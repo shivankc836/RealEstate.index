@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DreamHomes Real Estate</title>
+    <style>
+        body { margin: 0; font-family: 'Poppins', sans-serif; background: #eef2f5; }
+        header { background: url('https://images.unsplash.com/photo-1502005097973-6a7082348e28?auto=format&fit=crop&w=1200&q=80'); 
+                 background-size: cover; background-position: center; color: white; padding: 120px 40px; text-align: center; }
+        header h1 { font-size: 55px; text-shadow: 2px 2px 6px rgba(0,0,0,0.6); }
+        header p { font-size: 24px; margin-top: 10px; }
+        header .cta-btn { margin-top: 26px; background: #0077b6; padding: 16px 32px; color: white; font-size: 18px; border-radius: 6px; text-decoration: none; }
+        header .cta-btn:hover { background: #00b4d8; }
+        
+        nav { background: white; display: flex; justify-content: center; padding: 15px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        nav a { text-decoration: none; color: #0077b6; font-weight: bold; margin: 0 25px; padding: 10px; border-radius: 6px; }
+        nav a:hover { background: #0077b6; color: white; }
+
+        section { padding: 45px; max-width: 1300px; margin: auto; }
+        h2 { color: #0077b6; font-size: 30px; margin-bottom: 25px; }
+
+        .search-box { background: white; padding: 25px; border-radius: 14px; margin-bottom: 38px; box-shadow: 0 2px 5px rgba(0,0,0,0.15); }
+        .search-box input, .search-box select { padding: 12px; margin: 10px; width: 210px; border-radius: 6px; border: 1px solid #ccc; }
+
+        .property-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+        .card { background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 6px rgba(0,0,0,0.15); transition: 0.3s; }
+        .card:hover { transform: scale(1.03); }
+        .card img { width: 100%; height: 220px; object-fit: cover; }
+        .card-body { padding: 18px; }
+        .price { color: #0077b6; font-size: 22px; font-weight: bold; }
+
+        .about-box, .reviews-box { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+        .review { background: #f7fafc; padding: 18px; border-left: 6px solid #0077b6; margin: 18px 0; border-radius: 6px; }
+
+        form { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 2px 6px rgba(0,0,0,0.15); }
+        form input, form textarea { width: 100%; padding: 12px; margin: 12px 0; border-radius: 6px; border: 1px solid #ccc; }
+        form button { background: #0077b6; color: white; border: none; padding: 14px 20px; border-radius: 6px; cursor: pointer; font-size: 17px; }
+        form button:hover { background: #00b4d8; }
+
+        footer { background: #003049; color: white; text-align: center; padding: 25px; margin-top: 50px; font-size: 16px; }
+        .social a { color: white; margin: 0 12px; font-size: 20px; text-decoration: none; }
+
+        @media (max-width: 900px) {
+            .property-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>DreamHomes Real Estate</h1>
+    <p>Discover Premium Properties Designed for Luxurious Living</p>
+    <a href="#listings" class="cta-btn">Explore Properties</a>
+</header>
+
+<nav>
+    <a href="#listings">Properties</a>
+    <a href="#about">About Us</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#inquiry">Inquiry</a>
+</nav>
+
+<!-- Search Filters -->
+<section>
+    <h2>🔍 Search Properties</h2>
+    <div class="search-box">
+        <input type="text" placeholder="Location">
+        <select>
+            <option>Property Type</option>
+            <option>Apartment</option>
+            <option>Independent House</option>
+            <option>Villa</option>
+        </select>
+        <select>
+            <option>Budget Range</option>
+            <option>₹20L - ₹50L</option>
+            <option>₹50L - ₹1Cr</option>
+            <option>₹1Cr - ₹3Cr</option>
+        </select>
+        <button style="padding:12px 20px; background:#0077b6; color:white; border:none; border-radius:6px;">Search</button>
+    </div>
+</section>
+
+<!-- Property Listings -->
+<section id="listings">
+    <h2>🏘 Featured Properties</h2>
+    <div class="property-grid">
+
+        <div class="card">
+            <img src="https://thumbs.dreamstime.com/b/luxury-high-rise-condo-penthouse-night-design-background-instagram-facebook-wall-painting-ai-created-content-329356533.jpg">
+            <div class="card-body">
+                <h3>3BHK Luxury Apartment</h3>
+                <p>Mumbai • Sea View • Fully Furnished</p>
+                <p class="price">₹1.85 Cr</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be">
+            <div class="card-body">
+                <h3>4BHK Villa with Garden</h3>
+                <p>Bengaluru • Private Parking • Spacious Lawn</p>
+                <p class="price">₹2.40 Cr</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+            <div class="card-body">
+                <h3>2BHK Comfort Apartment</h3>
+                <p>Pune • Gated Community • Gym + Pool</p>
+                <p class="price">₹78 Lakh</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://wallpaperaccess.com/full/1408411.jpg">
+            <div class="card-body">
+                <h3>Beachfront 5BHK Villa</h3>
+                <p>Goa • Private Beach • Premium Interiors</p>
+                <p class="price">₹4.90 Cr</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1494526585095-c41746248156">
+            <div class="card-body">
+                <h3>3BHK Smart Home</h3>
+                <p>Chennai • Voice-Controlled Appliances</p>
+                <p class="price">₹1.30 Cr</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae">
+            <div class="card-body">
+                <h3>Luxury Penthouse</h3>
+                <p>Delhi • Rooftop Terrace • City Skyline View</p>
+                <p class="price">₹3.65 Cr</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- About Us -->
+<section id="about">
+    <h2>🏢 About DreamHomes</h2>
+    <div class="about-box">
+        <p>
+            DreamHomes is a premium real estate agency with 15+ years of experience in delivering
+            high-quality living spaces across India. We specialize in luxury homes, smart apartments,
+            elegant villas, and investment-worthy properties.
+        </p>
+        <p>
+            Our mission is to help you find the home that inspires your lifestyle and suits your
+            aspirations — effortlessly and transparently.
+        </p>
+    </div>
+</section>
+
+<!-- Reviews -->
+<section id="reviews">
+    <h2>⭐ Customer Reviews</h2>
+    <div class="reviews-box">
+        <div class="review">
+            “We bought our first villa through DreamHomes. Professional service & top-notch support.” — Rahul & Priya
+        </div>
+        <div class="review">
+            “The listing options and loan assistance helped me invest smartly. Highly recommended!” — Ananya Mehta
+        </div>
+        <div class="review">
+            “Smooth process from inquiry to possession. Absolutely love our penthouse!” — Mr. & Mrs. Kapoor
+        </div>
+    </div>
+</section>
+
+<!-- Inquiry Form -->
+<section id="inquiry">
+    <h2>📩 Property Inquiry Form</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="text" placeholder="Phone Number">
+        <input type="text" placeholder="Property Interested In">
+        <textarea rows="5" placeholder="Message / Requirements"></textarea>
+        <button type="submit">Submit Inquiry</button>
+    </form>
+</section>
+
+<footer>
+    © 2025 DreamHomes Real Estate | All Rights Reserved  
+    <div class="social">
+        <a href="#">🌐</a>
+        <a href="#">📘</a>
+        <a href="#">📸</a>
+        <a href="#">🐦</a>
+    </div>
+</footer>
+
+</body>
+</html>
